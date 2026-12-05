@@ -22,7 +22,7 @@ To start, I used the 'ping' command to just verify if there is an established co
 <img width="885" height="190" alt="image" src="https://github.com/user-attachments/assets/d942bed9-5200-4c56-b86a-dd1e2fadf584" />
 Command used: **nmap -p 80,443 192.168.56.1**<br>
 Next I used the 'nmap' command because I wanted to identify any open ports in the system and if there are any available services. The scan had identified 2 open ports:<br>
-*Port 80 - HTTP*<br>
+*Port 80 - HTTP* <br>
 *Port 443 - HTTPS*
 
 This shows that the target has accessible web services on the network.
