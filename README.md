@@ -1,23 +1,14 @@
 **1. Introduction**
 
-This repository contains the practical work for Lab 4 of the Vulnerability Analysis course.
+This lab involved active footprinting, reconnaissance, and vulnerability testing against  Damn Vulnerable Web Application (DVWA) using Kali Linux. Many techniques had been used for this lab work, including host discovery, port scanning, service and version detection, HTTP header enumeration, web technology fingerprinting and directory enumeration. To find the open ports, running services and network connectivity tools were used, such as Ping, Nmap, cURL, Gobuster and others. Vulnerability testing was performed with DVWA like SQL Injection and OS Command Injection.
 
-The purpose of this lab is to perform network reconnaissance, active footprinting and vulnerability testing against Damn Vulnerable Web Application (DVWA).
 
-The assessment was conducted in an isolated virtual environment using Kali Linux as the attacker machine and DVWA running on XAMPP as the target.
-
-2. Lab Environment
+**2. Lab Environment**
 
 Target Machine
-Operating System: Windows
-Web Server: Apache 2.4.65
-PHP Version: 8.5.12
-Application: DVWA
-IP Address: 192.168.56.1
-Open Ports: 80 (HTTP), 443 (HTTPS)
+<img width="940" height="220" alt="image" src="https://github.com/user-attachments/assets/0dfede09-df71-4c16-b278-8d4b051b8c17" />
+
+
 
 Attacker Machine
-Operating System: Kali Linux
-Virtualisation: Oracle VirtualBox
-IP Address: 192.168.56.102
-Network: Host-Only Adapter
+<img width="941" height="165" alt="image" src="https://github.com/user-attachments/assets/04b16315-7abe-4422-9d5e-d3e08ab4cec2" />
