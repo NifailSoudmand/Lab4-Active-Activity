@@ -24,7 +24,6 @@ To start, I used the `ping` command to verify if there is an established connect
 <img width="885" height="190" alt="image" src="https://github.com/user-attachments/assets/d942bed9-5200-4c56-b86a-dd1e2fadf584" />
 
 Command used: **`nmap -p 80,443 192.168.56.1`**
-
 Next, I used the `nmap` command because I wanted to identify any open ports in the system and see if there are any available services. The scan identified 2 open ports:
 - **Port 80 - HTTP**
 - **Port 443 - HTTPS**
