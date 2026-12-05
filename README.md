@@ -77,7 +77,7 @@ It had completed 4,613 requests with different status codes. This just shows how
 ## **4. Vulnerability Testing**
 
 ### *4.1 SQL Injection*
-Finding: Using Kali Linux, demonstrated in DVWA SQL Injection successfully
+Finding: Using Kali Linux, demonstrated in DVWA SQL Injection successfully <br>
 <img width="359" height="409" alt="image" src="https://github.com/user-attachments/assets/018a156d-9749-4ed5-9e98-0cc3a58366a9" />
 <img width="388" height="405" alt="image" src="https://github.com/user-attachments/assets/60686290-6dfb-4a8a-85e1-9ad9541f2896" />
 <img width="598" height="412" alt="image" src="https://github.com/user-attachments/assets/590a3f6d-0f3f-432f-a52d-03090b660711" />
