@@ -34,8 +34,13 @@ This shows that the target has accessible web services on the network.
 <img width="877" height="390" alt="image" src="https://github.com/user-attachments/assets/2a224a46-40b8-486d-9941-6ba6de66368c" />
 
 Command used: **`nmap -sV -sC -p 80,443 192.168.56.1`**<br>
-I wanted to see if they are other information from the target I could get like the software versions and services. Finding them helps me to know whether any of their services are out of date or can be exploited with any vulnerabilities. I was able to find 3 things:<br>
+I wanted to see if they are other information from the target I could get, like the software versions and services. Finding them helps me to know whether any of their services are out of date or can be exploited with any vulnerabilities. I was able to find 3 things:<br>
 - **Apache 2.4.65**
 - **PHP 8.5.12**
 - **OpenSSL 3.5.1**
+
+### *3.4 HTTP*
+<img width="952" height="257" alt="image" src="https://github.com/user-attachments/assets/c2673fbd-13a4-456f-9f26-4da85a518c00" />
+
+Command used: **'curl -I http://192.168.56.1/dvwa/login.php'**
 
