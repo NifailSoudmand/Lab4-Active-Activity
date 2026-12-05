@@ -10,7 +10,7 @@ Target Machine
 
 Attacker Machine
 <img width="941" height="165" alt="image" src="https://github.com/user-attachments/assets/04b16315-7abe-4422-9d5e-d3e08ab4cec2" />
-
+___
 
 **3. Active Footprinting**
 
