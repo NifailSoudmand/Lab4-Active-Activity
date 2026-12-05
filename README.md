@@ -13,7 +13,6 @@ Attacker Machine
 ___
 
 **3. Active Footprinting**
-
 *3.1 Ping*
 <img width="917" height="192" alt="image" src="https://github.com/user-attachments/assets/3d87cafd-b892-4a2c-ac35-a54659af58bf" />
 Command used: **ping -c 4 192.168.56.1**<br>
