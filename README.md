@@ -1,4 +1,5 @@
-*1. Introduction*
+**1. Introduction**
+
 This repository contains the practical work for Lab 4 of the Vulnerability Analysis course.
 
 The purpose of this lab is to perform network reconnaissance, active footprinting and vulnerability testing against Damn Vulnerable Web Application (DVWA).
