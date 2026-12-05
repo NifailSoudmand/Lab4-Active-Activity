@@ -18,7 +18,6 @@ ___
 <img width="917" height="192" alt="image" src="https://github.com/user-attachments/assets/3d87cafd-b892-4a2c-ac35-a54659af58bf" />
 
 Command used: **`ping -c 4 192.168.56.1`**
-
 To start, I used the `ping` command to verify if there is an established connection between the attacker and the target machine. The `ping` sends a request to the target and sees if it responds back.
 
 ### *3.2 Nmap*
