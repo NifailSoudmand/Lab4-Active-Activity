@@ -93,10 +93,10 @@ Doing this shows how easy it is to modify and retrieve multiple records that sho
 
 ### *4.2 OS Command Injection*
 Finding: Using Kali Linux, demonstrated in DVWA OS Command Injection successfully<br> 
-Input: 127.0.0.1
+Input: 127.0.0.1<br>
 <img width="555" height="385" alt="image" src="https://github.com/user-attachments/assets/1931f69e-8b74-4e9b-9e13-5efa3f407413" /> <br>
 
-Input: 127.0.0.1 & whoami
+Input: 127.0.0.1 & whoami <br>
 <img width="545" height="377" alt="image" src="https://github.com/user-attachments/assets/06ce9664-8208-458d-a566-807fd6e9065d" />
 
 **Analysis:**
