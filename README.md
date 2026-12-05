@@ -26,3 +26,8 @@ Next I used the 'nmap' command because I wanted to identify any open ports in th
 *Port 443 - HTTPS*
 
 This shows that the target has accessible web services on the network.
+
+## ***Your Working Heading***
+
+**Port 80 - HTTP**
+**Port 443 - HTTPS**
