@@ -18,5 +18,11 @@ ___
 Command used: **ping -c 4 192.168.56.1**<br>
 To start, I used the 'ping' command to just verify if there is an established connection between the attacker and the target machine. The 'ping' would send a request to the target and see if it responds back.
 
-### *3.2 Ping*
+### *3.2 Nmap*
 <img width="885" height="190" alt="image" src="https://github.com/user-attachments/assets/d942bed9-5200-4c56-b86a-dd1e2fadf584" />
+Command used: **nmap -p 80,443 192.168.56.1**<br>
+Next I used the 'nmap' command because I wanted to identify any open ports in the system and if there are any available services. The scan had identified 2 open ports:<br>
+*Port 80 - HTTP*
+*Port 443 - HTTPS*
+
+This shows that the target has accessible web services on the network.
