@@ -43,4 +43,32 @@ I wanted to see if they are other information from the target I could get, like 
 <img width="952" height="257" alt="image" src="https://github.com/user-attachments/assets/c2673fbd-13a4-456f-9f26-4da85a518c00" />
 
 Command used: **`curl -I http://192.168.56.1/dvwa/login.php`**
+I wanted to get HTTP response headers from the web server because they reveal information on how the web server will respond to different requests. I used `cURL` to retrieve the HTTP response from the login page of DVWA. `cURL` is good because it retrieves the HTTP response without downloading the whole webpage. It showed that it was using **Apache 2.4.65** and **PHP 8.5.12**. It also showed cookies being used related to the session like **PHPSESSID** and security.
 
+### *3.5 WhatWeb*
+<img width="1035" height="152" alt="image" src="https://github.com/user-attachments/assets/e99afca3-c271-45ea-b061-b769ba4faddf" />
+
+Command used: **`whatweb http://192.168.56.1/dvwa/`**
+I used `whatweb` to scan for fingerprinting against the DVWA. It identified Apache, OpenSSL, PHP, the technologies used by the login page and cookie information. What it found:
+
+- **Web Server: Apache 2.4.65**
+- **Operating Environment: Windows 64-bit**
+- **IP Address: 192.168.56.1**
+- **PHP Version: 8.5.12**
+- **OpenSSL Version: 3.5.1**
+- **Application: DVWA**
+- **Web Technology: HTML5**
+- **Cookies: PHPSESSID and security**
+- **Password input field detected.**
+
+These are helpful for security testers to know and understand which components need more of a focus on.
+
+### *3.6 Web Directory Gobuster*
+<img width="940" height="572" alt="image" src="https://github.com/user-attachments/assets/3644e3b7-42e7-4edb-919f-fac10e661863" />
+
+Command used: **`gobuster dir -u http://192.168.56.1/dvwa/ -w /usr/share/wordlists/dirb/common.txt`**
+For the final finding, I used Gobuster to discover different directories and files that were accessible but also those that were not visible if navigating the website as normal. Different resources had different status codes, such as:
+- **200 OK**
+- **301 Moved**
+- **302 Found**
+- **403 Forbidden**
