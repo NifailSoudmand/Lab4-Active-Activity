@@ -67,8 +67,48 @@ These are helpful for security testers to know and understand which components n
 <img width="940" height="572" alt="image" src="https://github.com/user-attachments/assets/3644e3b7-42e7-4edb-919f-fac10e661863" />
 
 Command used: **`gobuster dir -u http://192.168.56.1/dvwa/ -w /usr/share/wordlists/dirb/common.txt`**
-For the final finding, I used Gobuster to discover different directories and files that were accessible but also those that were not visible if navigating the website as normal. Different resources had different status codes, such as:
+For the final finding, I used Gobuster to discover different directories and files that were accessible but also those that were not visible when navigating the website as normal. Different resources had different status codes, such as:
 - **200 OK**
 - **301 Moved**
 - **302 Found**
 - **403 Forbidden**
+It had completed 4,613 requests with different status codes. This just shows how directory enumeration would help testers identify any potential resources that may be exposed that need focus on.
+
+## **4. Vulnerability Testing**
+
+### *4.1 SQL Injection*
+Finding: Using Kali Linux, demonstrated in DVWA SQL Injection successfully
+<img width="359" height="409" alt="image" src="https://github.com/user-attachments/assets/018a156d-9749-4ed5-9e98-0cc3a58366a9" />
+<img width="388" height="405" alt="image" src="https://github.com/user-attachments/assets/60686290-6dfb-4a8a-85e1-9ad9541f2896" />
+<img width="598" height="412" alt="image" src="https://github.com/user-attachments/assets/590a3f6d-0f3f-432f-a52d-03090b660711" />
+
+**Analysis:**
+Attackers would use SQL Injection to access database information and queries to change it to their benefit.
+In the evidence shown:
+- Normal input returned one database record.
+- A single quotation mark caused an SQL syntax error.
+- 1' OR '1'='1' # returned multiple database records.
+Doing this shows how easy it is to modify and retrieve multiple records that shouldn’t be able to get. Attackers could access unauthorised information due to this.
+**CWE:** *CWE-89 – Improper Neutralization of Special Elements used in an SQL Command.*
+
+### *4.2 OS Command Injection*
+Finding: Using Kali Linux, demonstrated in DVWA OS Command Injection successfully<br> 
+Input: 127.0.0.1
+<img width="555" height="385" alt="image" src="https://github.com/user-attachments/assets/1931f69e-8b74-4e9b-9e13-5efa3f407413" /> <br>
+
+Input: 127.0.0.1 & whoami
+<img width="545" height="377" alt="image" src="https://github.com/user-attachments/assets/06ce9664-8208-458d-a566-807fd6e9065d" />
+
+**Analysis:**
+The user was allowed to execute another command to display the Windows account name on the device. Using & as a command separator lets another command be executed. This lets attackers execute commands that are unauthorised in the operating system.
+**CWE:** *CWE-78 – Improper Neutralization of Special Elements used in an OS Command.*
+
+### *4.3 Limitations*
+1.	This was in an isolated environment with DVWA which is intentionally vulnerable instead of a real website.
+2.	Nmap scans are only concentrated on ports 80 and 443 instead of all the ports.
+3.	Handful of vulnerabilities could be tested.
+4.	DVWA was on Low security level.
+
+
+## *5 Conclusions*
+This lab activity shows how network reconnaissance and testing for vulnerabilities can help identify and secure weaknesses in the web application. Vulnerabilities in SQL Injection and OS Command Injection were successfully shown and shows how attackers can manipulate databases and execute system commands due to insufficient input handling.
